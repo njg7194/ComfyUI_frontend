@@ -1782,6 +1782,18 @@
     "noInputImage": "No input image connected",
     "cropPreviewAlt": "Crop preview"
   },
+  "painter": {
+    "tool": "Tool",
+    "brush": "Brush",
+    "eraser": "Eraser",
+    "size": "Cursor Size",
+    "color": "Color Picker",
+    "hardness": "Hardness",
+    "width": "Width",
+    "height": "Height",
+    "background": "Background",
+    "clear": "Clear"
+  },
   "boundingBox": {
     "x": "X",
     "y": "Y",
